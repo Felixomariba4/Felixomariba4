@@ -21,6 +21,6 @@ Building practical mobile interfaces, M-Pesa payment integrations, and regional 
 ---
 
 ### 📫 Connect With Me
-* **Portfolio:** [YOUR-SITE-NAME.netlify.app](https://YOUR-SITE-NAME.netlify.app)
+* **Portfolio:** [YOUR-SITE-NAME.netlify.app](https://felix.netlify.app)
 * **LinkedIn:** [linkedin.com/in/felixomariba](https://www.linkedin.com/in/felixomariba)
 * **Email:** [felixomariba026@gmail.com](mailto:felixomariba026@gmail.com)
