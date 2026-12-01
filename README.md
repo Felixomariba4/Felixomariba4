@@ -7,7 +7,7 @@ Building practical mobile interfaces, M-Pesa payment integrations, and regional 
 ---
 
 ### 🚀 Featured Work
-* **[Fello Portfolio](https://YOUR-SITE-NAME.netlify.app)** — Live developer portfolio showcasing engineering projects, code previews, and progress milestones.
+* **[Fello Portfolio](https://fello-pdq0.netlify.app/)** — Live developer portfolio showcasing engineering projects, code previews, and progress milestones.
 * **[Safisha App](https://github.com/Felixomariba4/safisha-app)** — Multi-role frontend service and delivery interface (Customer, Shop, and Driver views) with M-Pesa STK Push checkout flow.
 * **[M-Pesa Daraja STK Push](https://github.com/Felixomariba4/mpesa-daraja-stk-push)** — Python and Flask integration using the Safaricom Daraja API to trigger and handle STK Push prompts.
 * **[NaiRide](https://github.com/Felixomariba4/nairide)** — Nairobi regional carpooling frontend and Android XML commuter corridor interface.
@@ -21,6 +21,6 @@ Building practical mobile interfaces, M-Pesa payment integrations, and regional 
 ---
 
 ### 📫 Connect With Me
-* **Portfolio:** [YOUR-SITE-NAME.netlify.app](https://felix.netlify.app)
+* **Portfolio:** [fello-pdq0.netlify.app](https://fello-pdq0.netlify.app/)
 * **LinkedIn:** [linkedin.com/in/felixomariba](https://www.linkedin.com/in/felixomariba)
 * **Email:** [felixomariba026@gmail.com](mailto:felixomariba026@gmail.com)
